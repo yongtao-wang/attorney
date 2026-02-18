@@ -1,0 +1,1056 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567801",
+    "name": "张明远",
+    "avatar": null,
+    "firm": "北京中伦律师事务所",
+    "jurisdiction": ["中国", "北京"],
+    "license_number": "11101200510xxxxxx",
+    "years_of_practice": 18,
+    "specialties": ["商事纠纷", "公司法", "合同法", "并购重组"],
+    "cases_handled": 520,
+    "win_rate": 87.5,
+    "contact_email": "zhang.mingyuan@mock.attorney.com",
+    "contact_phone": "+86-10-xxxx-xxxx",
+    "bio": "张明远律师，北京大学法学博士，中伦律师事务所高级合伙人。专注于商事争议解决和公司治理领域，曾代理多起重大商业纠纷案件。",
+    "language": ["中文", "English"],
+    "bar_admissions": [
+      {"country": "中国", "state": "北京", "license": "律师执业证", "year": 2005}
+    ],
+    "past_cases": [
+      {
+        "id": "case-0101",
+        "case_title": "某科技公司与投资方股权回购纠纷",
+        "case_type": "公司法",
+        "year": 2023,
+        "outcome": "won",
+        "description": "代理科技公司就投资方恶意行使股权回购权一事提起诉讼，最终法院认定回购条件未成就，驳回对方请求。",
+        "document_url": "https://wenshu.court.gov.cn/website/wenshu/181107ANFZ0BXSK4/index.html?docId=mock0101"
+      },
+      {
+        "id": "case-0102",
+        "case_title": "某制造企业跨省并购重组争议",
+        "case_type": "并购重组",
+        "year": 2022,
+        "outcome": "settled",
+        "description": "代理目标公司就并购价格调整条款与收购方产生争议，经多轮谈判促成双方在补偿方案上达成调解协议。",
+        "document_url": null
+      },
+      {
+        "id": "case-0103",
+        "case_title": "某贸易公司合同违约索赔案",
+        "case_type": "合同法",
+        "year": 2021,
+        "outcome": "won",
+        "description": "代理原告就供货合同中的质量违约条款提起诉讼，成功获得违约金及损失赔偿共计 1200 余万元。",
+        "document_url": "https://wenshu.court.gov.cn/website/wenshu/181107ANFZ0BXSK4/index.html?docId=mock0103"
+      },
+      {
+        "id": "case-0104",
+        "case_title": "某上市公司股东会决议撤销纠纷",
+        "case_type": "公司法",
+        "year": 2020,
+        "outcome": "lost",
+        "description": "代理少数股东申请撤销董事会违规决议，因举证时效问题，法院最终未支持撤销请求。",
+        "document_url": null
+      }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567802",
+    "name": "李婉清",
+    "avatar": null,
+    "firm": "上海锦天城律师事务所",
+    "jurisdiction": ["中国", "上海"],
+    "license_number": "13101200711xxxxxx",
+    "years_of_practice": 15,
+    "specialties": ["知识产权", "专利", "商标", "著作权"],
+    "cases_handled": 380,
+    "win_rate": 91.2,
+    "contact_email": "li.wanqing@mock.attorney.com",
+    "contact_phone": "+86-21-xxxx-xxxx",
+    "bio": "李婉清律师，华东政法大学知识产权法硕士，锦天城律师事务所合伙人。在知识产权保护和技术转让领域拥有丰富经验。",
+    "language": ["中文"],
+    "bar_admissions": [
+      {"country": "中国", "state": "上海", "license": "律师执业证", "year": 2007}
+    ],
+    "past_cases": [
+      {
+        "id": "case-0201",
+        "case_title": "某半导体公司核心专利侵权诉讼",
+        "case_type": "专利",
+        "year": 2023,
+        "outcome": "won",
+        "description": "代理国内半导体企业就竞争对手侵犯其发明专利提起诉讼，法院判决侵权成立，判赔 800 万元并要求立即停止侵权行为。",
+        "document_url": "https://wenshu.court.gov.cn/website/wenshu/181107ANFZ0BXSK4/index.html?docId=mock0201"
+      },
+      {
+        "id": "case-0202",
+        "case_title": "知名品牌商标侵权行政投诉",
+        "case_type": "商标",
+        "year": 2022,
+        "outcome": "won",
+        "description": "代理境外品牌方就国内仿冒商标向国家知识产权局提起异议，成功阻止近似商标注册，保护了委托方的商标权益。",
+        "document_url": null
+      },
+      {
+        "id": "case-0203",
+        "case_title": "某软件公司著作权侵权纠纷",
+        "case_type": "著作权",
+        "year": 2021,
+        "outcome": "settled",
+        "description": "代理软件开发商就竞争对手抄袭源代码提起诉讼，经司法鉴定确认侵权事实后，双方达成调解，对方支付赔偿并授权使用。",
+        "document_url": null
+      },
+      {
+        "id": "case-0204",
+        "case_title": "某医药企业专利无效宣告请求",
+        "case_type": "专利",
+        "year": 2020,
+        "outcome": "won",
+        "description": "代理医药企业就竞争对手恶意抢注的配方专利向专利复审委员会提起无效宣告请求，成功宣告涉案专利全部无效。",
+        "document_url": "https://wenshu.court.gov.cn/website/wenshu/181107ANFZ0BXSK4/index.html?docId=mock0204"
+      }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567803",
+    "name": "王建国",
+    "avatar": null,
+    "firm": "广东广和律师事务所",
+    "jurisdiction": ["中国", "广东", "深圳"],
+    "license_number": "14403200610xxxxxx",
+    "years_of_practice": 20,
+    "specialties": ["劳动法", "劳动仲裁", "人力资源合规", "社保纠纷"],
+    "cases_handled": 650,
+    "win_rate": 85.0,
+    "contact_email": "wang.jianguo@mock.attorney.com",
+    "contact_phone": "+86-755-xxxx-xxxx",
+    "bio": "王建国律师，中国政法大学法学学士，广和律师事务所资深律师。二十年劳动法实务经验，擅长处理复杂劳资纠纷。",
+    "language": ["中文"],
+    "bar_admissions": [
+      {"country": "中国", "state": "广东", "license": "律师执业证", "year": 2006}
+    ],
+    "past_cases": [
+      {
+        "id": "case-0301",
+        "case_title": "某制造企业裁员集体劳动争议",
+        "case_type": "劳动仲裁",
+        "year": 2023,
+        "outcome": "settled",
+        "description": "代理企业应对 200 余名员工集体劳动仲裁，经与工会协商及多轮调解，以合理补偿方案妥善解决劳资纠纷，避免了大规模诉讼。",
+        "document_url": null
+      },
+      {
+        "id": "case-0302",
+        "case_title": "某高管竞业限制违约索赔案",
+        "case_type": "劳动法",
+        "year": 2022,
+        "outcome": "won",
+        "description": "代理科技公司就前高管违反竞业限制协议跳槽至竞争对手一事提起仲裁和诉讼，获赔违约金 120 万元。",
+        "document_url": "https://wenshu.court.gov.cn/website/wenshu/181107ANFZ0BXSK4/index.html?docId=mock0302"
+      },
+      {
+        "id": "case-0303",
+        "case_title": "员工工伤认定行政复议",
+        "case_type": "劳动法",
+        "year": 2021,
+        "outcome": "won",
+        "description": "代理工伤职工就用人单位拒绝工伤认定申请提起行政复议，成功推翻原裁定，为当事人争取到合法工伤待遇。",
+        "document_url": null
+      },
+      {
+        "id": "case-0304",
+        "case_title": "某外资企业社保合规整改纠纷",
+        "case_type": "人力资源合规",
+        "year": 2020,
+        "outcome": "lost",
+        "description": "代理外资企业就历史社保欠缴问题与社保局谈判，因历史欠缴金额较大且证据不利，最终未能减免滞纳金。",
+        "document_url": null
+      }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567804",
+    "name": "陈雅芳",
+    "avatar": null,
+    "firm": "北京家理律师事务所",
+    "jurisdiction": ["中国", "北京"],
+    "license_number": "11101201211xxxxxx",
+    "years_of_practice": 12,
+    "specialties": ["婚姻家庭", "离婚纠纷", "财产分割", "子女抚养"],
+    "cases_handled": 420,
+    "win_rate": 89.3,
+    "contact_email": "chen.yafang@mock.attorney.com",
+    "contact_phone": "+86-10-xxxx-xxxx",
+    "bio": "陈雅芳律师，中国人民大学家事法方向研究生，家理律师事务所合伙人。专注于婚姻家庭法律服务，温和细腻的处理风格受到客户好评。",
+    "language": ["中文"],
+    "bar_admissions": [
+      {"country": "中国", "state": "北京", "license": "律师执业证", "year": 2012}
+    ],
+    "past_cases": [
+      {
+        "id": "case-0401",
+        "case_title": "高净值人士离婚财产分割案",
+        "case_type": "财产分割",
+        "year": 2023,
+        "outcome": "won",
+        "description": "代理一方当事人就价值逾亿元的夫妻共同财产（含公司股权、多套房产）进行分割诉讼，最终获判超过 60% 份额。",
+        "document_url": null
+      },
+      {
+        "id": "case-0402",
+        "case_title": "跨国婚姻子女抚养权争议",
+        "case_type": "子女抚养",
+        "year": 2022,
+        "outcome": "won",
+        "description": "代理在华工作的外籍配偶一方争取子女抚养权，结合子女最佳利益原则，法院将抚养权判归本方。",
+        "document_url": null
+      },
+      {
+        "id": "case-0403",
+        "case_title": "婚前财产认定与赠与撤销纠纷",
+        "case_type": "婚姻家庭",
+        "year": 2021,
+        "outcome": "settled",
+        "description": "代理当事人就婚前购置房产在婚后产生的归属争议进行诉讼，经调解双方就房产变现后的分配比例达成协议。",
+        "document_url": null
+      },
+      {
+        "id": "case-0404",
+        "case_title": "离婚后抚养费变更申请",
+        "case_type": "子女抚养",
+        "year": 2020,
+        "outcome": "won",
+        "description": "代理当事人申请变更抚养费标准，经举证对方收入大幅提升，法院支持抚养费上调申请。",
+        "document_url": null
+      }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567805",
+    "name": "刘志强",
+    "avatar": null,
+    "firm": "浙江天册律师事务所",
+    "jurisdiction": ["中国", "浙江", "杭州"],
+    "license_number": "13301200810xxxxxx",
+    "years_of_practice": 16,
+    "specialties": ["房产纠纷", "建设工程", "土地法", "拆迁补偿"],
+    "cases_handled": 480,
+    "win_rate": 83.7,
+    "contact_email": "liu.zhiqiang@mock.attorney.com",
+    "contact_phone": "+86-571-xxxx-xxxx",
+    "bio": "刘志强律师，浙江大学法学院毕业，天册律师事务所资深合伙人。在房产建工领域深耕十余年，处理过多起标的额过亿的重大案件。",
+    "language": ["中文"],
+    "bar_admissions": [
+      {"country": "中国", "state": "浙江", "license": "律师执业证", "year": 2008}
+    ],
+    "past_cases": [
+      {
+        "id": "case-0501",
+        "case_title": "某开发商逾期交房违约纠纷",
+        "case_type": "房产纠纷",
+        "year": 2023,
+        "outcome": "won",
+        "description": "代理业主就开发商延期两年交房提起集体诉讼，成功为百余名业主争取到违约金赔偿及装修损失补偿。",
+        "document_url": "https://wenshu.court.gov.cn/website/wenshu/181107ANFZ0BXSK4/index.html?docId=mock0501"
+      },
+      {
+        "id": "case-0502",
+        "case_title": "建设工程施工合同欠款追偿",
+        "case_type": "建设工程",
+        "year": 2022,
+        "outcome": "won",
+        "description": "代理建筑施工方向业主追偿工程款 3000 余万元，通过申请建筑工程优先受偿权，最终全额收回欠款。",
+        "document_url": null
+      },
+      {
+        "id": "case-0503",
+        "case_title": "城市更新项目拆迁补偿行政诉讼",
+        "case_type": "拆迁补偿",
+        "year": 2021,
+        "outcome": "settled",
+        "description": "代理被征收人就旧城改造项目补偿标准偏低提起行政诉讼，经政府协调，补偿金额上调约 40%，当事人撤诉和解。",
+        "document_url": null
+      },
+      {
+        "id": "case-0504",
+        "case_title": "土地使用权转让合同纠纷",
+        "case_type": "土地法",
+        "year": 2019,
+        "outcome": "lost",
+        "description": "代理受让方就土地出让方违约提起诉讼，因合同中相关条款存在歧义，法院对违约责任认定对己方不利，驳回主要诉求。",
+        "document_url": null
+      }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567806",
+    "name": "赵鹏飞",
+    "avatar": null,
+    "firm": "北京大成律师事务所",
+    "jurisdiction": ["中国", "北京", "全国"],
+    "license_number": "11101200910xxxxxx",
+    "years_of_practice": 14,
+    "specialties": ["刑事辩护", "经济犯罪", "职务犯罪", "刑事合规"],
+    "cases_handled": 310,
+    "win_rate": 78.5,
+    "contact_email": "zhao.pengfei@mock.attorney.com",
+    "contact_phone": "+86-10-xxxx-xxxx",
+    "bio": "赵鹏飞律师，清华大学法学博士，大成律师事务所刑事部负责人。在刑事辩护领域有突出表现，多次承办社会关注度高的刑事案件。",
+    "language": ["中文", "English"],
+    "bar_admissions": [
+      {"country": "中国", "state": "北京", "license": "律师执业证", "year": 2009}
+    ],
+    "past_cases": [
+      {
+        "id": "case-0601",
+        "case_title": "某企业高管职务侵占罪辩护",
+        "case_type": "职务犯罪",
+        "year": 2023,
+        "outcome": "won",
+        "description": "代理被指控职务侵占的企业副总裁进行无罪辩护，通过梳理财务证据证明涉案款项系合法报酬，最终获判无罪。",
+        "document_url": null
+      },
+      {
+        "id": "case-0602",
+        "case_title": "某金融机构合规人员骗贷案",
+        "case_type": "经济犯罪",
+        "year": 2022,
+        "outcome": "won",
+        "description": "代理被指控参与骗贷的银行员工进行辩护，成功证明当事人系被上级授意操作、主观上无犯罪故意，获判缓刑。",
+        "document_url": null
+      },
+      {
+        "id": "case-0603",
+        "case_title": "某上市公司财务造假刑事案",
+        "case_type": "经济犯罪",
+        "year": 2021,
+        "outcome": "settled",
+        "description": "代理财务造假案件的从犯人员，通过争取认罪认罚，大幅压缩量刑幅度，当事人最终适用缓刑处理。",
+        "document_url": null
+      },
+      {
+        "id": "case-0604",
+        "case_title": "某地方官员受贿罪辩护",
+        "case_type": "职务犯罪",
+        "year": 2020,
+        "outcome": "lost",
+        "description": "代理被指控受贿的地方官员，尽管提出多项无罪抗辩意见，法院最终仍认定受贿事实，判处有期徒刑。",
+        "document_url": null
+      }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567807",
+    "name": "孙晓蕾",
+    "avatar": null,
+    "firm": "上海市方达律师事务所",
+    "jurisdiction": ["中国", "上海"],
+    "license_number": "13101201511xxxxxx",
+    "years_of_practice": 9,
+    "specialties": ["互联网法", "数据合规", "隐私保护", "电子商务"],
+    "cases_handled": 180,
+    "win_rate": 90.0,
+    "contact_email": "sun.xiaolei@mock.attorney.com",
+    "contact_phone": "+86-21-xxxx-xxxx",
+    "bio": "孙晓蕾律师，复旦大学法学院毕业，方达律师事务所TMT组律师。专注于互联网和数据合规领域，为多家知名科技企业提供合规咨询。",
+    "language": ["中文", "English"],
+    "bar_admissions": [
+      {"country": "中国", "state": "上海", "license": "律师执业证", "year": 2015}
+    ],
+    "past_cases": [
+      {
+        "id": "case-0701",
+        "case_title": "某平台违规收集用户个人信息行政处罚申诉",
+        "case_type": "数据合规",
+        "year": 2023,
+        "outcome": "settled",
+        "description": "代理某互联网平台就监管部门认定的违规收集个人信息行为进行申诉，经整改和谈判，最终将罚款金额降低 60%。",
+        "document_url": null
+      },
+      {
+        "id": "case-0702",
+        "case_title": "某跨境电商平台数据跨境传输合规案",
+        "case_type": "隐私保护",
+        "year": 2022,
+        "outcome": "won",
+        "description": "代理跨境电商平台就数据出境安全评估提供法律支持，协助通过国家网信办标准合同备案，顺利实现合规数据跨境传输。",
+        "document_url": null
+      },
+      {
+        "id": "case-0703",
+        "case_title": "某直播平台不正当竞争纠纷",
+        "case_type": "互联网法",
+        "year": 2021,
+        "outcome": "won",
+        "description": "代理直播平台就竞争对手爬取其平台内容数据的不正当竞争行为提起诉讼，获赔经济损失及合理维权费用。",
+        "document_url": "https://wenshu.court.gov.cn/website/wenshu/181107ANFZ0BXSK4/index.html?docId=mock0703"
+      }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567808",
+    "name": "黄德华",
+    "avatar": null,
+    "firm": "四川发现律师事务所",
+    "jurisdiction": ["中国", "四川", "成都"],
+    "license_number": "15101201010xxxxxx",
+    "years_of_practice": 13,
+    "specialties": ["交通事故", "人身损害", "保险理赔", "医疗纠纷"],
+    "cases_handled": 560,
+    "win_rate": 86.8,
+    "contact_email": "huang.dehua@mock.attorney.com",
+    "contact_phone": "+86-28-xxxx-xxxx",
+    "bio": "黄德华律师，西南政法大学毕业，发现律师事务所高级律师。擅长处理交通事故和人身损害赔偿案件，为当事人争取合理赔偿。",
+    "language": ["中文"],
+    "bar_admissions": [
+      {"country": "中国", "state": "四川", "license": "律师执业证", "year": 2010}
+    ],
+    "past_cases": [
+      {
+        "id": "case-0801",
+        "case_title": "重大交通事故死亡赔偿案",
+        "case_type": "交通事故",
+        "year": 2023,
+        "outcome": "won",
+        "description": "代理交通事故遇难者家属向肇事方及保险公司索赔，成功获赔死亡赔偿金、丧葬费及精神损害抚慰金合计 230 余万元。",
+        "document_url": "https://wenshu.court.gov.cn/website/wenshu/181107ANFZ0BXSK4/index.html?docId=mock0801"
+      },
+      {
+        "id": "case-0802",
+        "case_title": "医疗损害责任纠纷",
+        "case_type": "医疗纠纷",
+        "year": 2022,
+        "outcome": "won",
+        "description": "代理患者家属就手术失误导致的严重后遗症提起医疗损害赔偿诉讼，经司法鉴定认定医方存在过错，获赔 80 余万元。",
+        "document_url": null
+      },
+      {
+        "id": "case-0803",
+        "case_title": "保险公司拒赔交通事故纠纷",
+        "case_type": "保险理赔",
+        "year": 2021,
+        "outcome": "won",
+        "description": "代理被保险人就保险公司以饮酒驾车为由拒绝理赔提起诉讼，通过证明委托方并非主要责任方，成功获得保险赔付。",
+        "document_url": null
+      },
+      {
+        "id": "case-0804",
+        "case_title": "高空坠物人身伤害索赔案",
+        "case_type": "人身损害",
+        "year": 2020,
+        "outcome": "settled",
+        "description": "代理受害者就高空坠物致伤事件向物业公司及可能侵权的住户提起诉讼，最终经调解由物业方承担主要赔偿责任。",
+        "document_url": null
+      }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567809",
+    "name": "周文杰",
+    "avatar": null,
+    "firm": "江苏致邦律师事务所",
+    "jurisdiction": ["中国", "江苏", "南京"],
+    "license_number": "13201201310xxxxxx",
+    "years_of_practice": 11,
+    "specialties": ["民事诉讼", "合同纠纷", "债权债务", "民间借贷"],
+    "cases_handled": 340,
+    "win_rate": 84.2,
+    "contact_email": "zhou.wenjie@mock.attorney.com",
+    "contact_phone": "+86-25-xxxx-xxxx",
+    "bio": "周文杰律师，南京大学法学硕士，致邦律师事务所合伙人。民商事诉讼经验丰富，尤其擅长合同纠纷和债权债务类案件。",
+    "language": ["中文"],
+    "bar_admissions": [
+      {"country": "中国", "state": "江苏", "license": "律师执业证", "year": 2013}
+    ],
+    "past_cases": [
+      {
+        "id": "case-0901",
+        "case_title": "民间借贷合同诈骗纠纷",
+        "case_type": "民间借贷",
+        "year": 2023,
+        "outcome": "won",
+        "description": "代理出借人就借款人以虚假抵押担保骗取借款的行为提起诉讼，法院认定欺诈事实，判令被告偿还本金及利息共计 500 余万元。",
+        "document_url": "https://wenshu.court.gov.cn/website/wenshu/181107ANFZ0BXSK4/index.html?docId=mock0901"
+      },
+      {
+        "id": "case-0902",
+        "case_title": "供应商货款拖欠追偿案",
+        "case_type": "债权债务",
+        "year": 2022,
+        "outcome": "won",
+        "description": "代理供应商向下游企业追偿长期拖欠的货款及利息，通过申请财产保全成功冻结对方资产，最终全额追回欠款。",
+        "document_url": null
+      },
+      {
+        "id": "case-0903",
+        "case_title": "工程分包合同纠纷",
+        "case_type": "合同纠纷",
+        "year": 2021,
+        "outcome": "settled",
+        "description": "代理分包商就总包方拖欠工程款提起仲裁，经仲裁调解达成分期付款方案，当事人最终收回全部欠款。",
+        "document_url": null
+      },
+      {
+        "id": "case-0904",
+        "case_title": "借款人破产清算债权申报",
+        "case_type": "债权债务",
+        "year": 2020,
+        "outcome": "lost",
+        "description": "代理债权人参与借款方破产清算程序，因有担保债权人优先受偿，普通债权最终仅获少量清偿，未能全额回收欠款。",
+        "document_url": null
+      }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567810",
+    "name": "吴佳琳",
+    "avatar": null,
+    "firm": "北京金杜律师事务所",
+    "jurisdiction": ["中国", "北京", "美国", "纽约"],
+    "license_number": "11101201111xxxxxx",
+    "years_of_practice": 13,
+    "specialties": ["跨境投资", "国际贸易", "外商投资", "跨境争议"],
+    "cases_handled": 220,
+    "win_rate": 88.6,
+    "contact_email": "wu.jialin@mock.attorney.com",
+    "contact_phone": "+86-10-xxxx-xxxx",
+    "bio": "吴佳琳律师，哥伦比亚大学法学硕士（LL.M.），金杜律师事务所合伙人。拥有中美双重执业资格，专注于跨境投资和国际贸易法律服务。",
+    "language": ["中文", "English"],
+    "bar_admissions": [
+      {"country": "中国", "state": "北京", "license": "律师执业证", "year": 2011},
+      {"country": "美国", "state": "New York", "license": "NY Bar", "year": 2013}
+    ],
+    "past_cases": [
+      {
+        "id": "case-1001",
+        "case_title": "中美合资企业股权争议仲裁",
+        "case_type": "跨境争议",
+        "year": 2023,
+        "outcome": "won",
+        "description": "代理中方股东就中美合资企业股权稀释及利润分配争议提起 ICC 国际仲裁，成功获裁决支持，维护了中方的控股权益。",
+        "document_url": null
+      },
+      {
+        "id": "case-1002",
+        "case_title": "美国对华反倾销调查应对",
+        "case_type": "国际贸易",
+        "year": 2022,
+        "outcome": "won",
+        "description": "代理国内出口企业应对美国商务部反倾销调查，通过提供完整的成本核算证据，成功争取到低于行业平均水平的反倾销税率。",
+        "document_url": null
+      },
+      {
+        "id": "case-1003",
+        "case_title": "外商在华独资企业并购审查",
+        "case_type": "外商投资",
+        "year": 2021,
+        "outcome": "settled",
+        "description": "代理欧洲投资方就其在华收购项目进行安全审查申报，协助完成全套合规文件，项目最终获批但附有若干限制条件。",
+        "document_url": null
+      },
+      {
+        "id": "case-1004",
+        "case_title": "跨境电商知识产权侵权争议",
+        "case_type": "跨境争议",
+        "year": 2020,
+        "outcome": "won",
+        "description": "代理国内品牌在美国亚马逊平台就仿冒品侵权提起诉讼，成功申请临时禁令并获得赔偿，保护了品牌在海外的市场权益。",
+        "document_url": null
+      }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567811",
+    "name": "James Mitchell",
+    "avatar": null,
+    "firm": "Baker McKenzie LLP",
+    "jurisdiction": ["美国", "New York", "California"],
+    "license_number": "NY-123456",
+    "years_of_practice": 22,
+    "specialties": ["Corporate Law", "Mergers & Acquisitions", "Securities", "Capital Markets"],
+    "cases_handled": 400,
+    "win_rate": 90.5,
+    "contact_email": "james.mitchell@mock.attorney.com",
+    "contact_phone": "+1-212-xxx-xxxx",
+    "bio": "James Mitchell is a senior partner at Baker McKenzie specializing in corporate transactions and M&A. Harvard Law School graduate with over 20 years of experience advising Fortune 500 companies.",
+    "language": ["English"],
+    "bar_admissions": [
+      {"country": "美国", "state": "New York", "license": "NY Bar", "year": 2004},
+      {"country": "美国", "state": "California", "license": "CA Bar", "year": 2006}
+    ],
+    "past_cases": [
+      {
+        "id": "case-1101",
+        "case_title": "Tech Company vs. Activist Investor – Hostile Takeover Defense",
+        "case_type": "Mergers & Acquisitions",
+        "year": 2023,
+        "outcome": "won",
+        "description": "Defended a Fortune 500 technology company against a hostile takeover attempt by an activist hedge fund. Successfully implemented a rights plan and shareholder outreach strategy that repelled the bid.",
+        "document_url": null
+      },
+      {
+        "id": "case-1102",
+        "case_title": "Cross-Border Acquisition – SEC Disclosure Dispute",
+        "case_type": "Securities",
+        "year": 2022,
+        "outcome": "settled",
+        "description": "Represented an acquirer in an SEC investigation over alleged disclosure failures during a $2.4B cross-border acquisition. Negotiated a settlement with no admission of wrongdoing and a civil penalty.",
+        "document_url": null
+      },
+      {
+        "id": "case-1103",
+        "case_title": "Private Equity-Backed Leveraged Buyout Dispute",
+        "case_type": "Corporate Law",
+        "year": 2021,
+        "outcome": "won",
+        "description": "Advised a private equity firm in resolving post-closing disputes over working capital adjustments in a $1.8B leveraged buyout, securing a favorable arbitration award.",
+        "document_url": null
+      }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567812",
+    "name": "Sarah Chen",
+    "avatar": null,
+    "firm": "Morrison & Foerster LLP",
+    "jurisdiction": ["美国", "California", "San Francisco"],
+    "license_number": "CA-234567",
+    "years_of_practice": 15,
+    "specialties": ["Intellectual Property", "Patent Litigation", "Trade Secrets", "Technology"],
+    "cases_handled": 280,
+    "win_rate": 88.9,
+    "contact_email": "sarah.chen@mock.attorney.com",
+    "contact_phone": "+1-415-xxx-xxxx",
+    "bio": "Sarah Chen is a partner at Morrison & Foerster's IP group. Stanford Law graduate, she represents leading technology companies in complex patent disputes and IP strategy.",
+    "language": ["English", "中文"],
+    "bar_admissions": [
+      {"country": "美国", "state": "California", "license": "CA Bar", "year": 2011}
+    ],
+    "past_cases": [
+      {
+        "id": "case-1201",
+        "case_title": "Semiconductor Patent Portfolio Infringement Suit",
+        "case_type": "Patent Litigation",
+        "year": 2023,
+        "outcome": "won",
+        "description": "Represented a chip manufacturer in asserting a portfolio of 12 patents against a competitor. Jury verdict awarded $340M in damages after a three-week trial in the Northern District of California.",
+        "document_url": null
+      },
+      {
+        "id": "case-1202",
+        "case_title": "Trade Secret Misappropriation – Former Employee Case",
+        "case_type": "Trade Secrets",
+        "year": 2022,
+        "outcome": "won",
+        "description": "Secured a preliminary injunction preventing a departing engineer from using proprietary AI model architectures at a competitor, protecting critical R&D investments.",
+        "document_url": null
+      },
+      {
+        "id": "case-1203",
+        "case_title": "Standard-Essential Patent License Dispute",
+        "case_type": "Patent Litigation",
+        "year": 2021,
+        "outcome": "settled",
+        "description": "Defended a smartphone manufacturer against FRAND royalty claims involving a portfolio of 5G standard-essential patents. Negotiated a global license agreement on FRAND terms.",
+        "document_url": null
+      }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567813",
+    "name": "Michael Johnson",
+    "avatar": null,
+    "firm": "Kirkland & Ellis LLP",
+    "jurisdiction": ["美国", "Illinois", "Chicago"],
+    "license_number": "IL-345678",
+    "years_of_practice": 18,
+    "specialties": ["Criminal Defense", "White Collar Crime", "Federal Defense", "Internal Investigations"],
+    "cases_handled": 350,
+    "win_rate": 82.3,
+    "contact_email": "michael.johnson@mock.attorney.com",
+    "contact_phone": "+1-312-xxx-xxxx",
+    "bio": "Michael Johnson is a distinguished criminal defense attorney in Chicago. Former federal prosecutor with extensive trial experience in white-collar criminal cases.",
+    "language": ["English"],
+    "bar_admissions": [
+      {"country": "美国", "state": "Illinois", "license": "IL Bar", "year": 2008}
+    ],
+    "past_cases": [
+      {
+        "id": "case-1301",
+        "case_title": "Federal Wire Fraud and Securities Fraud Defense",
+        "case_type": "White Collar Crime",
+        "year": 2023,
+        "outcome": "won",
+        "description": "Defended a hedge fund manager against federal charges of wire fraud and securities fraud. Jury acquitted on all counts after a two-week trial, successfully challenging the government's evidence of intent.",
+        "document_url": null
+      },
+      {
+        "id": "case-1302",
+        "case_title": "Healthcare Fraud Investigation – DOJ Inquiry",
+        "case_type": "Federal Defense",
+        "year": 2022,
+        "outcome": "settled",
+        "description": "Represented a medical device company under DOJ investigation for alleged Medicare billing fraud. Negotiated a deferred prosecution agreement with a compliance monitor and financial penalty.",
+        "document_url": null
+      },
+      {
+        "id": "case-1303",
+        "case_title": "Corporate Executive Insider Trading Defense",
+        "case_type": "White Collar Crime",
+        "year": 2020,
+        "outcome": "lost",
+        "description": "Defended a corporate officer charged with insider trading based on tips from a company insider. Despite challenging the evidence chain, the jury found the defendant guilty on two counts.",
+        "document_url": null
+      }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567814",
+    "name": "Emily Rodriguez",
+    "avatar": null,
+    "firm": "Greenberg Traurig LLP",
+    "jurisdiction": ["美国", "Florida", "Miami"],
+    "license_number": "FL-456789",
+    "years_of_practice": 12,
+    "specialties": ["Immigration Law", "Employment Visas", "Family Immigration", "Deportation Defense"],
+    "cases_handled": 600,
+    "win_rate": 91.0,
+    "contact_email": "emily.rodriguez@mock.attorney.com",
+    "contact_phone": "+1-305-xxx-xxxx",
+    "bio": "Emily Rodriguez is a leading immigration attorney in Florida. Bilingual in English and Spanish, she specializes in employment-based and family immigration matters.",
+    "language": ["English", "Spanish"],
+    "bar_admissions": [
+      {"country": "美国", "state": "Florida", "license": "FL Bar", "year": 2014}
+    ],
+    "past_cases": [
+      {
+        "id": "case-1401",
+        "case_title": "EB-1A Extraordinary Ability Petition – Research Scientist",
+        "case_type": "Employment Visas",
+        "year": 2023,
+        "outcome": "won",
+        "description": "Successfully obtained EB-1A approval for a biomedical researcher whose initial petition was denied. Rebuilt the evidentiary record highlighting the client's national-level awards and published citations.",
+        "document_url": null
+      },
+      {
+        "id": "case-1402",
+        "case_title": "Removal Defense – Cancellation of Removal",
+        "case_type": "Deportation Defense",
+        "year": 2022,
+        "outcome": "won",
+        "description": "Represented a long-term permanent resident facing deportation following a drug-related conviction. Secured cancellation of removal by demonstrating exceptional hardship to U.S. citizen children.",
+        "document_url": null
+      },
+      {
+        "id": "case-1403",
+        "case_title": "Family-Based Petition – Consular Processing Denial Appeal",
+        "case_type": "Family Immigration",
+        "year": 2021,
+        "outcome": "settled",
+        "description": "Overturned a visa denial based on misrepresentation grounds through a successful waiver application, reuniting a family after a 4-year separation.",
+        "document_url": null
+      }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567815",
+    "name": "David Kim",
+    "avatar": null,
+    "firm": "Latham & Watkins LLP",
+    "jurisdiction": ["美国", "California", "Los Angeles"],
+    "license_number": "CA-567890",
+    "years_of_practice": 14,
+    "specialties": ["Employment Law", "Workplace Discrimination", "Wrongful Termination", "Labor Relations"],
+    "cases_handled": 320,
+    "win_rate": 86.5,
+    "contact_email": "david.kim@mock.attorney.com",
+    "contact_phone": "+1-213-xxx-xxxx",
+    "bio": "David Kim is a partner in Latham & Watkins' employment law practice. UCLA Law graduate specializing in complex employment disputes and workplace compliance.",
+    "language": ["English", "한국어"],
+    "bar_admissions": [
+      {"country": "美国", "state": "California", "license": "CA Bar", "year": 2012}
+    ],
+    "past_cases": [
+      {
+        "id": "case-1501",
+        "case_title": "Wrongful Termination – Whistleblower Retaliation",
+        "case_type": "Wrongful Termination",
+        "year": 2023,
+        "outcome": "won",
+        "description": "Represented a tech employee terminated after reporting financial irregularities internally. Secured a $2.1M settlement after filing a whistleblower retaliation lawsuit under California Labor Code.",
+        "document_url": null
+      },
+      {
+        "id": "case-1502",
+        "case_title": "Class Action – Gender Pay Discrimination",
+        "case_type": "Workplace Discrimination",
+        "year": 2022,
+        "outcome": "settled",
+        "description": "Co-led a class action on behalf of 80+ female employees alleging systemic pay discrimination at a media company. Class certified and case settled for $8.5M with structural remediation measures.",
+        "document_url": null
+      },
+      {
+        "id": "case-1503",
+        "case_title": "Executive Non-Compete Enforcement Dispute",
+        "case_type": "Employment Law",
+        "year": 2021,
+        "outcome": "won",
+        "description": "Successfully defended a senior executive against an employer seeking to enforce a non-compete agreement. California court invalidated the clause under Business & Professions Code §16600.",
+        "document_url": null
+      }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567816",
+    "name": "Amanda Williams",
+    "avatar": null,
+    "firm": "Skadden, Arps, Slate, Meagher & Flom LLP",
+    "jurisdiction": ["美国", "New York"],
+    "license_number": "NY-678901",
+    "years_of_practice": 10,
+    "specialties": ["Real Estate", "Commercial Leasing", "Property Development", "Zoning"],
+    "cases_handled": 200,
+    "win_rate": 87.0,
+    "contact_email": "amanda.williams@mock.attorney.com",
+    "contact_phone": "+1-212-xxx-xxxx",
+    "bio": "Amanda Williams is a real estate attorney at Skadden. She advises developers, investors, and lenders on complex real estate transactions and land use matters.",
+    "language": ["English"],
+    "bar_admissions": [
+      {"country": "美国", "state": "New York", "license": "NY Bar", "year": 2016}
+    ],
+    "past_cases": [
+      {
+        "id": "case-1601",
+        "case_title": "Mixed-Use Development Zoning Variance Appeal",
+        "case_type": "Zoning",
+        "year": 2023,
+        "outcome": "won",
+        "description": "Secured zoning variance approval for a $300M mixed-use development in Brooklyn after initial denial. Negotiated community benefit agreements that addressed neighborhood concerns.",
+        "document_url": null
+      },
+      {
+        "id": "case-1602",
+        "case_title": "Commercial Lease Dispute – Force Majeure Claim",
+        "case_type": "Commercial Leasing",
+        "year": 2022,
+        "outcome": "settled",
+        "description": "Represented a retail landlord in disputes with tenants invoking COVID-19 force majeure clauses to withhold rent. Negotiated individual lease restructuring agreements preserving long-term tenancy.",
+        "document_url": null
+      },
+      {
+        "id": "case-1603",
+        "case_title": "Real Estate Fraud – Title Dispute",
+        "case_type": "Real Estate",
+        "year": 2021,
+        "outcome": "won",
+        "description": "Recovered a Manhattan commercial property on behalf of an investor who had been defrauded through a forged title transfer. Obtained a court order restoring title and awarding compensatory damages.",
+        "document_url": null
+      }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567817",
+    "name": "Robert Thompson",
+    "avatar": null,
+    "firm": "Hogan Lovells LLP",
+    "jurisdiction": ["美国", "Washington DC", "Virginia"],
+    "license_number": "DC-789012",
+    "years_of_practice": 20,
+    "specialties": ["Government Contracts", "Regulatory Compliance", "Administrative Law", "Privacy Law"],
+    "cases_handled": 270,
+    "win_rate": 84.0,
+    "contact_email": "robert.thompson@mock.attorney.com",
+    "contact_phone": "+1-202-xxx-xxxx",
+    "bio": "Robert Thompson is a senior partner at Hogan Lovells focusing on government contracts and regulatory matters. Georgetown Law graduate with two decades of experience in Washington DC.",
+    "language": ["English"],
+    "bar_admissions": [
+      {"country": "美国", "state": "Washington DC", "license": "DC Bar", "year": 2006},
+      {"country": "美国", "state": "Virginia", "license": "VA Bar", "year": 2006}
+    ],
+    "past_cases": [
+      {
+        "id": "case-1701",
+        "case_title": "Federal Contract Bid Protest – GAO Appeal",
+        "case_type": "Government Contracts",
+        "year": 2023,
+        "outcome": "won",
+        "description": "Filed a successful bid protest at the GAO on behalf of a defense contractor who lost a $450M IT services contract to an unfair evaluation. GAO sustained the protest and ordered a re-evaluation.",
+        "document_url": null
+      },
+      {
+        "id": "case-1702",
+        "case_title": "GDPR and CCPA Cross-Border Data Transfer Compliance",
+        "case_type": "Privacy Law",
+        "year": 2022,
+        "outcome": "settled",
+        "description": "Advised a federal contractor on restructuring data handling practices following a DHS privacy audit. Negotiated a compliance plan avoiding significant financial penalties.",
+        "document_url": null
+      },
+      {
+        "id": "case-1703",
+        "case_title": "False Claims Act Defense – DoD Subcontractor",
+        "case_type": "Regulatory Compliance",
+        "year": 2021,
+        "outcome": "won",
+        "description": "Defended a defense subcontractor against False Claims Act allegations of billing irregularities. Demonstrated that billing discrepancies stemmed from ambiguous contract specifications, not fraud.",
+        "document_url": null
+      }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567818",
+    "name": "Lisa Wang",
+    "avatar": null,
+    "firm": "DLA Piper LLP",
+    "jurisdiction": ["美国", "California", "New York"],
+    "license_number": "CA-890123",
+    "years_of_practice": 11,
+    "specialties": ["Family Law", "Divorce", "Child Custody", "Prenuptial Agreements"],
+    "cases_handled": 450,
+    "win_rate": 89.5,
+    "contact_email": "lisa.wang@mock.attorney.com",
+    "contact_phone": "+1-415-xxx-xxxx",
+    "bio": "Lisa Wang is a family law specialist at DLA Piper. She handles high-net-worth divorce cases, custody disputes, and complex asset division matters. Fluent in English and Mandarin.",
+    "language": ["English", "中文"],
+    "bar_admissions": [
+      {"country": "美国", "state": "California", "license": "CA Bar", "year": 2015},
+      {"country": "美国", "state": "New York", "license": "NY Bar", "year": 2016}
+    ],
+    "past_cases": [
+      {
+        "id": "case-1801",
+        "case_title": "High-Net-Worth Divorce – Business Valuation Dispute",
+        "case_type": "Divorce",
+        "year": 2023,
+        "outcome": "won",
+        "description": "Represented a spouse in a $50M divorce involving contested valuation of a private tech company. Retained expert witnesses who challenged the opposing valuation, resulting in a significantly higher asset division.",
+        "document_url": null
+      },
+      {
+        "id": "case-1802",
+        "case_title": "International Child Custody – Hague Convention Case",
+        "case_type": "Child Custody",
+        "year": 2022,
+        "outcome": "won",
+        "description": "Secured the return of a child wrongfully removed to China by the other parent under the Hague Convention on International Child Abduction, working with foreign counsel to enforce the court order.",
+        "document_url": null
+      },
+      {
+        "id": "case-1803",
+        "case_title": "Prenuptial Agreement Enforcement Dispute",
+        "case_type": "Prenuptial Agreements",
+        "year": 2021,
+        "outcome": "settled",
+        "description": "Defended the validity of a prenuptial agreement challenged as unconscionable. The case settled favorably after demonstrating the agreement was executed with full disclosure and independent counsel.",
+        "document_url": null
+      }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567819",
+    "name": "Carlos Garcia",
+    "avatar": null,
+    "firm": "Quinn Emanuel Urquhart & Sullivan LLP",
+    "jurisdiction": ["美国", "Texas", "Houston"],
+    "license_number": "TX-901234",
+    "years_of_practice": 16,
+    "specialties": ["Personal Injury", "Product Liability", "Medical Malpractice", "Mass Torts"],
+    "cases_handled": 500,
+    "win_rate": 85.2,
+    "contact_email": "carlos.garcia@mock.attorney.com",
+    "contact_phone": "+1-713-xxx-xxxx",
+    "bio": "Carlos Garcia is a top personal injury attorney in Texas. He has recovered over $100 million for his clients in personal injury and product liability cases.",
+    "language": ["English", "Spanish"],
+    "bar_admissions": [
+      {"country": "美国", "state": "Texas", "license": "TX Bar", "year": 2010}
+    ],
+    "past_cases": [
+      {
+        "id": "case-1901",
+        "case_title": "Defective Medical Device – Spinal Implant Mass Tort",
+        "case_type": "Product Liability",
+        "year": 2023,
+        "outcome": "won",
+        "description": "Lead counsel in a multi-plaintiff mass tort against a medical device manufacturer whose spinal implants caused nerve damage. Jury awarded $18M in compensatory and punitive damages.",
+        "document_url": null
+      },
+      {
+        "id": "case-1902",
+        "case_title": "Surgical Error – Catastrophic Injury Malpractice",
+        "case_type": "Medical Malpractice",
+        "year": 2022,
+        "outcome": "settled",
+        "description": "Represented a patient left permanently disabled after a routine surgery. Obtained a $6.8M settlement after expert testimony established the surgical team's deviation from standard of care.",
+        "document_url": null
+      },
+      {
+        "id": "case-1903",
+        "case_title": "Truck Collision – Wrongful Death Claim",
+        "case_type": "Personal Injury",
+        "year": 2021,
+        "outcome": "won",
+        "description": "Recovered $4.2M for the family of a victim killed by a commercial truck driver who had exceeded federal hour-of-service limits. Case established carrier liability for regulatory non-compliance.",
+        "document_url": null
+      },
+      {
+        "id": "case-1904",
+        "case_title": "Industrial Chemical Exposure – Class Action",
+        "case_type": "Mass Torts",
+        "year": 2020,
+        "outcome": "lost",
+        "description": "Pursued a class action against a chemical plant on behalf of nearby residents alleging health harm from airborne toxins. Class was decertified due to differing individual exposure levels, ending the collective claim.",
+        "document_url": null
+      }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567820",
+    "name": "Jennifer Park",
+    "avatar": null,
+    "firm": "Cooley LLP",
+    "jurisdiction": ["美国", "California", "San Francisco"],
+    "license_number": "CA-012345",
+    "years_of_practice": 8,
+    "specialties": ["Startup Law", "Venture Capital", "Technology Transactions", "Data Privacy"],
+    "cases_handled": 150,
+    "win_rate": 92.0,
+    "contact_email": "jennifer.park@mock.attorney.com",
+    "contact_phone": "+1-650-xxx-xxxx",
+    "bio": "Jennifer Park is an associate at Cooley specializing in startup and venture capital transactions. She advises emerging companies on formation, financing, and regulatory compliance.",
+    "language": ["English", "한국어"],
+    "bar_admissions": [
+      {"country": "美国", "state": "California", "license": "CA Bar", "year": 2018}
+    ],
+    "past_cases": [
+      {
+        "id": "case-2001",
+        "case_title": "Series B Funding – Investor Rights Dispute",
+        "case_type": "Venture Capital",
+        "year": 2023,
+        "outcome": "won",
+        "description": "Represented a startup founder in a dispute with a lead Series B investor attempting to trigger anti-dilution provisions without proper board approval. Successfully challenged the investor's position, protecting founder equity.",
+        "document_url": null
+      },
+      {
+        "id": "case-2002",
+        "case_title": "SaaS Agreement IP Ownership Dispute",
+        "case_type": "Technology Transactions",
+        "year": 2022,
+        "outcome": "settled",
+        "description": "Resolved a dispute between an enterprise SaaS company and a customer claiming ownership of customizations developed during a joint implementation project. Negotiated a co-ownership structure with clear licensing terms.",
+        "document_url": null
+      },
+      {
+        "id": "case-2003",
+        "case_title": "CPRA Enforcement – Early-Stage Company Audit Response",
+        "case_type": "Data Privacy",
+        "year": 2022,
+        "outcome": "won",
+        "description": "Guided a seed-stage startup through a California Privacy Protection Agency audit triggered by a consumer complaint. Implemented a full privacy compliance program and resolved the audit without penalties.",
+        "document_url": null
+      }
+    ]
+  }
+]
