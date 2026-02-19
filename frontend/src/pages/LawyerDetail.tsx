@@ -1,4 +1,4 @@
-import { ArrowLeft, Award, Briefcase, ExternalLink, Languages, Mail, MapPin, Phone, TrendingUp } from 'lucide-react'
+import { ArrowLeft, Award, Briefcase, ExternalLink, Languages, MapPin, TrendingUp } from 'lucide-react'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Link, useParams } from 'react-router-dom'
 import { useEffect, useState } from 'react'
